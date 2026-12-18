@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission - Sunbeam</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">SUNBEAM <span>INSTITUTE</span></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+<li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+<li class="nav-item"><a class="nav-link active" href="admission.html">Admission</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+<li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="page-title">
+<div class="container">
+<h1>Admission Form</h1>
+<p>Apply for Your Favourite Course</p>
+</div>
+</div>
+
+<section class="section-space bg-light">
+<div class="container">
+<div class="form-card">
+<h2 class="text-center mb-4">Student Admission Form</h2>
+
+<form onsubmit="event.preventDefault(); alert('Admission enquiry submitted successfully!');">
+
+<div class="mb-3">
+<label class="form-label">Full Name</label>
+<input type="text" class="form-control" placeholder="Enter your name" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email Address</label>
+<input type="email" class="form-control" placeholder="Enter your email" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Mobile Number</label>
+<input type="tel" class="form-control" pattern="[0-9]{10}" placeholder="Enter 10 digit mobile number" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Qualification</label>
+<select class="form-select" required>
+<option value="">Select Qualification</option>
+<option>12th</option>
+<option>Diploma</option>
+<option>Graduate</option>
+<option>Post Graduate</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Select Course</label>
+<select class="form-select" required>
+<option value="">Choose Course</option>
+<option>Java Programming</option>
+<option>Full Stack Development</option>
+<option>Data Science</option>
+<option>Cloud Computing</option>
+<option>Software Testing</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Address</label>
+<textarea class="form-control" rows="3" placeholder="Enter your address"></textarea>
+</div>
+
+<button type="submit" class="btn btn-sunbeam w-100">Submit Application</button>
+
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container text-center">
+<h4>Sunbeam Institute</h4>
+<p>© 2026 All Rights Reserved</p>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
